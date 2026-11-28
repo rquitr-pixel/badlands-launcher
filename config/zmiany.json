@@ -4,13 +4,23 @@
     {
       "date": "2026-11-28",
       "title": "KONFLIKT: BADLANDS – AKTUALIZACJA 28.11",
-      "intro": "Ocaleni! To był pracowity tydzień na Nasdarze. Pustkowia zrobiły się głodniejsze i groźniejsze, ale wreszcie możecie postawić własne mury i zamknąć za sobą drzwi.",
+      "intro": "Ocaleni! To był pracowity tydzień na Nasdarze. Pustkowia zrobiły się głodniejsze i groźniejsze, ale wreszcie możecie postawić własne mury i zamknąć za sobą drzwi. Tablet Orion dostał nowy, czysty interfejs, a kilka zleceń wróciło na właściwe tory.",
       "sections": [
+        {
+          "title": "TABLET ORION",
+          "items": [
+            "Tablet ma nowy wygląd, w tym samym stylu co laptop Orion: nowocześnie, czytelnie i bez zbędnych ozdób. Stara, pomarańczowa ramka zostaje.",
+            "Na ekranie głównym widać, do której frakcji należysz.",
+            "Ekran wypełnia całą ramkę – zniknęły czarne paski po bokach."
+          ]
+        },
         {
           "title": "BUDOWA BAZY",
           "items": [
             "**Wreszcie możecie budować.** Fundamenty kwadratowe, trójkątne i ośmiokątne, ściany, stropy z włazami, schody, palisady i bramy. Do wyboru drewno, cegła albo blacha.",
-            "Drzwi i bramy zamkniesz na **zamek kodowy** albo na **kłódkę**. Zanim wbijesz pierwszy pal, przeczytaj zasady budowy baz w regulaminie (pkt 8)."
+            "Drzwi i bramy zamkniesz na **zamek kodowy** albo na **kłódkę**. Zanim wbijesz pierwszy pal, przeczytaj zasady budowy baz w regulaminie (pkt 8).",
+            "Po odrodzeniu każdy ocalały ma przy sobie **Plan budowy**, tak jak tablet.",
+            "Panel sterowania planu budowy jest teraz mniejszy i siedzi w prawym górnym rogu, więc mniej zasłania teren podczas stawiania."
           ]
         },
         {
@@ -34,7 +44,13 @@
             "Wrogowie, których masz wyeliminować w zleceniu, **naprawdę czekają na miejscu** i przychodzą w pełnej sile. Nie musisz już liczyć na przypadkowe spotkanie.",
             "Bojownicy z zadania Bazaru nie siedzą już w wiosce Dara-e Nur. Okopali się na zboczu góry na zachód od niej.",
             "Okno zleceń ma nową odsłonę **„Pustynny szlak”**: piasek, mosiądz, pieczęcie i dźwięki przy przyjęciu, porzuceniu i oddaniu zlecenia. Pasek zleceniodawców w tablecie mieści już wszystkie napisy.",
-            "**Konwój widmo**: ładunek leży w nowym, pewnym miejscu przy autostradzie M12. **Wyrok V**: wystarczy strzał z ponad 150 m."
+            "**Konwój widmo**: ładunek leży w nowym, pewnym miejscu przy autostradzie M12. **Wyrok V**: wystarczy strzał z ponad 150 m.",
+            "**Sejf Faruka**: karta leży teraz w sejfie. Po jej zabraniu sejf znika.",
+            "Tabliczka przy **Wiertnicy B** stoi w nowym miejscu.",
+            "**Kontrakt 3**: wystarczy eliminować cele z ponad **100 m**.",
+            "**Próg warty**: flary dostajesz już na starcie zlecenia, u wszystkich frakcji.",
+            "**Moje notatki** u Lekarki: dzienniki 1 i 3 leżą teraz w nowym miejscu.",
+            "**Woda króla**: gliniana tabliczka jest na miejscu i pojawia się ponownie, jeśli zniknie."
           ]
         },
         {
@@ -48,7 +64,8 @@
           "title": "PRZY WEJŚCIU NA SERWER",
           "items": [
             "Trzy nowe ekrany wczytywania: **Burza**, **Kino** i **Szlak**. Zmieniają się po kolei przy każdym wejściu.",
-            "Launcher dostał w tym tygodniu nowy, szklany wygląd. Zaktualizuje się sam, nic nie musisz robić."
+            "Launcher dostał w tym tygodniu nowy, szklany wygląd. Zaktualizuje się sam, nic nie musisz robić.",
+            "Odświeżyliśmy slajdy aktualności w launcherze: jest nowy film o budowaniu, slajd o dołączaniu do frakcji i zapowiedź minigier."
           ]
         }
       ],
