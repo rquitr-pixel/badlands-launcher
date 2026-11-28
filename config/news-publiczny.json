@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "title": "Szterben PoliceJob",
+      "date": "2026-10-30",
+      "tag": "NOWOŚĆ",
+      "description": "Pośród piasków i niebezpieczeństw Nasdary ktoś wciąż musi pilnować prawa. Odznaka, radiowóz i noce, w które nikt nie dzwoni po pomoc bez powodu. Na serwerze działa pełny system pracy w policji. Kim będziecie po tej stronie prawa, przekonacie się sami.",
+      "image": "images/slides/slide-szpolicejob-video.jpg",
+      "video": "images/slides/video-szpolicejob.mp4"
+    },
+    {
+      "title": "Twój dom jak nigdy wcześniej",
+      "date": "2026-11-28",
+      "tag": "NOWOŚĆ",
+      "description": "SzterbenBuilding to budowanie na własnych zasadach. Wznieście twierdzę, której nikt nie zdobędzie bez walki, albo postawcie cichą chatę na obrzeżach, z dala od cudzych oczu. Każdy kamień i każda deska będą Wasze.",
+      "image": "images/slides/slide-szbudowanie-video.jpg",
+      "video": "images/slides/video-szbudowanie.mp4"
+    },
+    {
+      "title": "Nie możesz z nimi wygrać? To do nich dołącz",
+      "date": "2026-11-28",
+      "tag": "DOSTĘPNE / W ROZWOJU",
+      "description": "Nasdara ma swoich panów: uzbrojone frakcje, których nie złamie samotny ocalały. Wykonuj zlecenia ich ludzi, zdobądź zaufanie i dołącz do szeregów. System już działa, ale wciąż go rozwijamy.",
+      "image": "images/slides/slide-frakcje-video.jpg",
+      "video": "images/slides/video-frakcje.mp4"
+    },
+    {
+      "title": "Więcej gier dla Ciebie",
+      "date": "2026-11-28",
+      "tag": "WKRÓTCE",
+      "description": "Gdy pustynia da chwilę wytchnienia, warto usiąść przy stole. W menu gier pod klawiszem F7 wkrótce pojawią się blackjack i jednoręki bandyta. Postawcie żetony i sprawdźcie, czy los Wam sprzyja.",
+      "image": "images/slides/slide-minigry-video.jpg",
+      "video": "images/slides/video-minigry.mp4"
+    },
+    {
+      "title": "Schowaj głowę w piach",
+      "date": "2026-10-30",
+      "tag": "NOWOŚĆ",
+      "description": "Pod piaskiem Nasdary czekają podziemne schrony. Ciasne, ciemne i bezpieczniejsze niż wszystko na powierzchni. Wystarczy je znaleźć i zająć, zanim zrobi to ktoś inny.",
+      "image": "images/slides/slide-szschrony-video.jpg",
+      "video": "images/slides/video-szschrony.mp4"
+    },
+    {
+      "title": "Otwórz własny sklep",
+      "date": "2026-10-22",
+      "tag": "NOWOŚĆ",
+      "description": "Na zakurzonych placach Badlands znów słychać targowanie. Dzięki SzterbenShops ocaleni mogą nająć zaufanego człowieka, który rozstawi dla nich kram i sprzeda każdy przyniesiony mu towar. Wy ruszacie po łupy na pustkowia, a on pilnuje lady, zanim wrócicie.",
+      "image": "images/slides/slide-szsklep-video.jpg",
+      "video": "images/slides/video-szsklep.mp4"
+    },
+    {
+      "title": "Serwer z modami",
+      "date": "2026-10-02",
+      "tag": "AKTUALIZACJA",
+      "description": "Na serwerze działają DayZ Expansion AI, broń ArmA 2 ACR, ubrania Roaster's Wardrobe, kamizelki MVS, celowniki Mounts & Sights, tłumiki Cookups oraz nasze własne mody Szterben (zadania, tworzenie postaci, tablet). Na całej mapie jest zaledwie kilka pojazdów: zardzewiałe pickupy, Łada 2107, GAZ-3309 i ZIL-130. Kliknij GRAJ – launcher pobierze brakujące mody i połączy Cię z serwerem.",
+      "image": "images/slides/slide-mody-video.jpg",
+      "video": "images/slides/video-mody.mp4"
+    }
+  ]
+}
