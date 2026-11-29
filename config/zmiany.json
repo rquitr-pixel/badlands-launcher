@@ -2,6 +2,29 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2026-11-29",
+      "title": "KONFLIKT: BADLANDS – AKTUALIZACJA 29.11",
+      "intro": "Ocaleni! Tablet Orion ma już pełny, nowy interfejs, spójny z laptopem Orion Rugged. Do tego każda frakcja dostała własną opaskę.",
+      "sections": [
+        {
+          "title": "TABLET ORION",
+          "items": [
+            "Cały interfejs tabletu został zaprojektowany na nowo. Tablet i laptop **Orion Rugged** mówią teraz jednym językiem: nowocześnie, czytelnie, bez zbędnych ozdób.",
+            "Na ekranie głównym czeka siatka aplikacji, a podświetlenie ikon jest jednolite i czyste – bez dziwnych linii.",
+            "Obraz wypełnia teraz całą ramkę tabletu. Krawędzie ekranu stykają się z obudową, bez luk i srebrnych pasków.",
+            "Mapa i karty dostały ten sam nowy wygląd."
+          ]
+        },
+        {
+          "title": "OPASKI FRAKCJI",
+          "items": [
+            "Każda z sześciu frakcji ma teraz własną **opaskę z godłem**. Dostaniesz ją na końcu szlaku zleceń werbownika, a u swoich możesz kupić kolejną za pełną butelkę wody."
+          ]
+        }
+      ],
+      "outro": "Do zobaczenia na Nasdarze."
+    },
+    {
       "date": "2026-11-28",
       "title": "KONFLIKT: BADLANDS – AKTUALIZACJA 28.11",
       "intro": "Ocaleni! To był pracowity tydzień na Nasdarze. Pustkowia zrobiły się głodniejsze i groźniejsze, ale wreszcie możecie postawić własne mury i zamknąć za sobą drzwi. Tablet Orion dostał nowy, czysty interfejs, a kilka zleceń wróciło na właściwe tory.",
