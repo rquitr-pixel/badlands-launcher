@@ -1,20 +1,20 @@
 {
   "items": [
     {
-      "title": "Szterben PoliceJob",
-      "date": "2026-10-30",
-      "tag": "NOWOŚĆ",
-      "description": "Pośród piasków i niebezpieczeństw Nasdary ktoś wciąż musi pilnować prawa. Odznaka, radiowóz i noce, w które nikt nie dzwoni po pomoc bez powodu. Na serwerze działa pełny system pracy w policji. Kim będziecie po tej stronie prawa, przekonacie się sami.",
-      "image": "images/slides/slide-szpolicejob-video.jpg",
-      "video": "images/slides/video-szpolicejob.mp4"
-    },
-    {
       "title": "Twój dom jak nigdy wcześniej",
       "date": "2026-11-28",
       "tag": "NOWOŚĆ",
       "description": "SzterbenBuilding to budowanie na własnych zasadach. Wznieście twierdzę, której nikt nie zdobędzie bez walki, albo postawcie cichą chatę na obrzeżach, z dala od cudzych oczu. Każdy kamień i każda deska będą Wasze.",
       "image": "images/slides/slide-szbudowanie-video.jpg",
       "video": "images/slides/video-szbudowanie.mp4"
+    },
+    {
+      "title": "Więcej gier dla Ciebie",
+      "date": "2026-11-28",
+      "tag": "WKRÓTCE",
+      "description": "Gdy pustynia da chwilę wytchnienia, warto usiąść przy stole. W menu gier pod klawiszem F7 wkrótce pojawią się blackjack i jednoręki bandyta. Postawcie żetony i sprawdźcie, czy los Wam sprzyja.",
+      "image": "images/slides/slide-minigry-video.jpg",
+      "video": "images/slides/video-minigry.mp4"
     },
     {
       "title": "Nie możesz z nimi wygrać? To do nich dołącz",
@@ -25,12 +25,12 @@
       "video": "images/slides/video-frakcje.mp4"
     },
     {
-      "title": "Więcej gier dla Ciebie",
-      "date": "2026-11-28",
-      "tag": "WKRÓTCE",
-      "description": "Gdy pustynia da chwilę wytchnienia, warto usiąść przy stole. W menu gier pod klawiszem F7 wkrótce pojawią się blackjack i jednoręki bandyta. Postawcie żetony i sprawdźcie, czy los Wam sprzyja.",
-      "image": "images/slides/slide-minigry-video.jpg",
-      "video": "images/slides/video-minigry.mp4"
+      "title": "Szterben PoliceJob",
+      "date": "2026-10-30",
+      "tag": "NOWOŚĆ",
+      "description": "Pośród piasków i niebezpieczeństw Nasdary ktoś wciąż musi pilnować prawa. Odznaka, radiowóz i noce, w które nikt nie dzwoni po pomoc bez powodu. Na serwerze działa pełny system pracy w policji. Kim będziecie po tej stronie prawa, przekonacie się sami.",
+      "image": "images/slides/slide-szpolicejob-video.jpg",
+      "video": "images/slides/video-szpolicejob.mp4"
     },
     {
       "title": "Schowaj głowę w piach",
