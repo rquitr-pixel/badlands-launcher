@@ -243,6 +243,11 @@
       "id": "3854135665",
       "name": "Szterben Mortar",
       "description": "Moździerz M224 60 mm."
+    },
+    {
+      "id": "3854360362",
+      "name": "Szterben Skins",
+      "description": "Skiny broni: kolekcje, zestawy do przebudowy broni, skrzynie, klucze i odznaki."
     }
   ],
   "szterbenMods": [
@@ -407,6 +412,12 @@
       "folder": "@SzterbenMortar",
       "workshopId": "3854135665",
       "description": "Moździerz M224 60 mm."
+    },
+    {
+      "name": "Szterben Skins",
+      "folder": "@SzterbenSkins",
+      "workshopId": "3854360362",
+      "description": "Skiny broni: kolekcje, zestawy do przebudowy broni, skrzynie, klucze i odznaki."
     }
   ]
 }
