@@ -2,6 +2,49 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2026-12-11",
+      "title": "KONFLIKT: BIAŁA PLAGA – NOWY SERWER",
+      "intro": "Ocaleni! Nasdara zostaje za nami. Serwer przenosi się na skutą lodem wyspę **Deer Isle**. Zaczynamy od zera: nowa mapa, nowe zadania i prawdziwa zima.",
+      "sections": [
+        {
+          "title": "ZIMOWA WYSPA DEER ISLE",
+          "items": [
+            "Cała wyspa leży pod śniegiem. Mróz, zamiecie i krótkie dni sprawiają, że ciepło i schronienie są tak samo ważne jak jedzenie.",
+            "Nowe postacie budzą się w **izbie ogrzania w gospodzie w Milo**, a nie w zaspie.",
+            "Postęp zaczyna się od zera. Wszyscy startują na równi."
+          ]
+        },
+        {
+          "title": "ZADANIA, HANDLARZE I FRAKCJE",
+          "items": [
+            "Na wyspie czeka około **260 zadań** od handlarzy i zleceniodawców pobocznych.",
+            "Sześć frakcji AI – Meridianie i Czyściciele zostali, doszły cztery nowe.",
+            "Sklep i ceny są dopasowane do gospodarki wyspy.",
+            "Broni palnej jest bardzo mało, najczęściej trafisz na pistolet.",
+            "Strefy KOS obejmują największe kompleksy wojskowe. W kilku strefach gazowych leży najlepszy łup."
+          ]
+        },
+        {
+          "title": "NOWOŚCI W GRZE",
+          "items": [
+            "Nowy ekwipunek: **zabezpieczony slot**, skrzynia u Eliasa Coombsa, przegrody w ładownicach i limit 42 kg.",
+            "Tablet Orion pokazuje mapę, handlarzy i zleceniodawców Deer Isle.",
+            "Zimowe minigry: Biały Szlak i Mroźny Bandyta.",
+            "Nowe menu pauzy i powiadomienia w zimowym stylu.",
+            "Moździerz M224 pojawi się podczas wydarzeń."
+          ]
+        },
+        {
+          "title": "LAUNCHER",
+          "items": [
+            "Launcher ma nowy wygląd w klimacie Białej Plagi.",
+            "Launcher sam pobierze nowe mody, w tym mapę Deer Isle. To około **16 GB**, więc pierwsze pobieranie potrwa dłużej niż zwykle."
+          ]
+        }
+      ],
+      "outro": "Do zobaczenia na wyspie. Ubierz się ciepło."
+    },
+    {
       "date": "2026-11-29",
       "title": "KONFLIKT: BADLANDS – AKTUALIZACJA 29.11",
       "intro": "Ocaleni! Tablet Orion ma już pełny, nowy interfejs, spójny z laptopem Orion Rugged. Do tego każda frakcja dostała własną opaskę.",

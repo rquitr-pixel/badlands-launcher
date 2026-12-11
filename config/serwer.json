@@ -1,5 +1,5 @@
 {
-  "_info": "Zdalna konfiguracja launchera Konflikt: Badlands. Launcher czyta ten plik przy starcie. Zmień server.ip (i ewentualnie porty) oraz workshopId modów Szterben, zapisz (Commit) – gracze dostaną zmianę przy następnym uruchomieniu launchera (do kilku minut opóźnienia cache GitHuba). Dopóki ip zawiera WPISZ, launcher pokazuje 'Wkrótce start'.",
+  "_info": "Zdalna konfiguracja launchera Konflikt: Biała Plaga. Launcher czyta ten plik przy starcie. Zmień server.ip (i ewentualnie porty) oraz workshopId modów Szterben, zapisz (Commit) – gracze dostaną zmianę przy następnym uruchomieniu launchera (do kilku minut opóźnienia cache GitHuba). Dopóki ip zawiera WPISZ, launcher pokazuje 'Wkrótce start'.",
   "newsUrl": "https://raw.githubusercontent.com/rquitr-pixel/badlands-launcher/main/config/news-publiczny.json",
   "server": {
     "ip": "136.243.69.186",
@@ -15,14 +15,34 @@
       "description": "Biblioteka wymagana przez mody serwera."
     },
     {
+      "id": "1602372402",
+      "name": "DeerIsle",
+      "description": "Mapa wyspy Deer Isle."
+    },
+    {
+      "id": "2981609048",
+      "name": "Winter Chernarus V2",
+      "description": "Zimowe tekstury i obiekty potrzebne zimowej mapie."
+    },
+    {
+      "id": "1984446692",
+      "name": "Winter Livonia",
+      "description": "Zimowe tekstury i obiekty potrzebne zimowej mapie."
+    },
+    {
+      "id": "1891132304",
+      "name": "Winter DeerIsle",
+      "description": "Zimowa wersja wyspy Deer Isle."
+    },
+    {
+      "id": "1828439124",
+      "name": "VPPAdminTools",
+      "description": "Narzędzia administracji (dla graczy niewidoczne)."
+    },
+    {
       "id": "2545327648",
       "name": "Dabs Framework",
       "description": "Biblioteka wymagana przez DayZ Expansion."
-    },
-    {
-      "id": "3827417304",
-      "name": "Szterben Budynki",
-      "description": "Przerobione budynki do zmian mapy (komisariat)."
     },
     {
       "id": "2291785308",
@@ -33,11 +53,6 @@
       "id": "2792982069",
       "name": "DayZ-Expansion-AI",
       "description": "Uzbrojone patrole AI i frakcje przeciwników."
-    },
-    {
-      "id": "1828439124",
-      "name": "VPPAdminTools",
-      "description": "Narzędzia administracji (dla graczy niewidoczne)."
     },
     {
       "id": "3649957186",
@@ -117,7 +132,7 @@
     {
       "id": "3817198899",
       "name": "Szterben Quests",
-      "description": "6 zleceniodawców, 97 zadań w 4 aktach, 5 zakończeń, frakcje AI i lojalność u handlarzy na Nasdarze."
+      "description": "Zadania fabularne, zleceniodawcy, frakcje AI i lojalność u handlarzy na Deer Isle."
     },
     {
       "id": "3817196667",
@@ -147,7 +162,7 @@
     {
       "id": "3817197606",
       "name": "Szterben Loading",
-      "description": "Ekrany ładowania Konflikt: Badlands."
+      "description": "Ekrany ładowania Konflikt: Biała Plaga."
     },
     {
       "id": "3817200263",
@@ -167,7 +182,7 @@
     {
       "id": "3820707122",
       "name": "Szterben Minigames",
-      "description": "Minigry w świecie gry."
+      "description": "Minigry w świecie gry, także zimowe."
     },
     {
       "id": "3823191287",
@@ -182,7 +197,7 @@
     {
       "id": "3830121800",
       "name": "Szterben Policja",
-      "description": "Policja na Nasdarze: komisariat, wyposażenie i mundury."
+      "description": "Policja: komisariat, wyposażenie i mundury."
     },
     {
       "id": "3830439063",
@@ -203,6 +218,31 @@
       "id": "3846487027",
       "name": "SzterbenBuilding",
       "description": "Budowa bazy: fundamenty, ściany, stropy z włazami, schody, palisady, bramy i drzwi z zamkiem kodowym lub kłódką."
+    },
+    {
+      "id": "3854135542",
+      "name": "Szterben EQ",
+      "description": "Ekwipunek Białej Plagi: zabezpieczony slot, przegrody w ładownicach i limit 42 kg."
+    },
+    {
+      "id": "3854135603",
+      "name": "Szterben Pauza",
+      "description": "Menu pauzy w zimowym stylu Białej Plagi."
+    },
+    {
+      "id": "3854135628",
+      "name": "Szterben Powiadomienia",
+      "description": "Powiadomienia w zimowym stylu Białej Plagi."
+    },
+    {
+      "id": "3827417304",
+      "name": "Szterben Budynki",
+      "description": "Przerobione budynki do zmian mapy (komisariat)."
+    },
+    {
+      "id": "3854135665",
+      "name": "Szterben Mortar",
+      "description": "Moździerz M224 60 mm."
     }
   ],
   "szterbenMods": [
@@ -222,7 +262,7 @@
       "name": "Szterben Quests",
       "folder": "@SzterbenQuests",
       "workshopId": "3817198899",
-      "description": "6 zleceniodawców, 97 zadań w 4 aktach, 5 zakończeń, frakcje AI i lojalność u handlarzy na Nasdarze."
+      "description": "Zadania fabularne, zleceniodawcy, frakcje AI i lojalność u handlarzy na Deer Isle."
     },
     {
       "name": "Szterben Character Creation",
@@ -258,7 +298,7 @@
       "name": "Szterben Loading",
       "folder": "@SzterbenLoading",
       "workshopId": "3817197606",
-      "description": "Ekrany ładowania Konflikt: Badlands."
+      "description": "Ekrany ładowania Konflikt: Biała Plaga."
     },
     {
       "name": "Szterben Rest",
@@ -282,7 +322,7 @@
       "name": "Szterben Minigames",
       "folder": "@SzterbenMinigames",
       "workshopId": "3820707122",
-      "description": "Minigry w świecie gry."
+      "description": "Minigry w świecie gry, także zimowe."
     },
     {
       "name": "Szterben Autorun",
@@ -312,13 +352,61 @@
       "name": "Szterben Policja",
       "folder": "@SzterbenPolicja",
       "workshopId": "3830121800",
-      "description": "Policja na Nasdarze: komisariat, wyposażenie i mundury."
+      "description": "Policja: komisariat, wyposażenie i mundury."
     },
     {
       "name": "Szterben Police Job",
       "folder": "@SzterbenPoliceJob",
       "workshopId": "3830439063",
       "description": "Praca w policji: służba, odznaka i klucze."
+    },
+    {
+      "name": "SzterbenBuilding",
+      "folder": "@SzterbenBuilding",
+      "workshopId": "3846487027",
+      "description": "Budowa bazy: fundamenty, ściany, stropy z włazami, schody, palisady, bramy i drzwi z zamkiem kodowym lub kłódką."
+    },
+    {
+      "name": "SzterbenRPchat",
+      "folder": "@SzterbenRPchat",
+      "workshopId": "3835551717",
+      "description": "Przezroczysty czat RP: /opis, /me i /do w zasięgu 15 m oraz nagłówki ekwipunku."
+    },
+    {
+      "name": "Szterben Fuel Fix",
+      "folder": "@SzterbenFuelFix",
+      "workshopId": "3830681476",
+      "description": "Poprawka paliwa i płynów w pojazdach po restarcie."
+    },
+    {
+      "name": "Szterben Budynki",
+      "folder": "@SzterbenBudynki",
+      "workshopId": "3827417304",
+      "description": "Przerobione budynki do zmian mapy (komisariat)."
+    },
+    {
+      "name": "Szterben EQ",
+      "folder": "@SzterbenEQ",
+      "workshopId": "3854135542",
+      "description": "Ekwipunek Białej Plagi: zabezpieczony slot, przegrody w ładownicach i limit 42 kg."
+    },
+    {
+      "name": "Szterben Pauza",
+      "folder": "@SzterbenPauza",
+      "workshopId": "3854135603",
+      "description": "Menu pauzy w zimowym stylu Białej Plagi."
+    },
+    {
+      "name": "Szterben Powiadomienia",
+      "folder": "@SzterbenPowiadomienia",
+      "workshopId": "3854135628",
+      "description": "Powiadomienia w zimowym stylu Białej Plagi."
+    },
+    {
+      "name": "Szterben Mortar",
+      "folder": "@SzterbenMortar",
+      "workshopId": "3854135665",
+      "description": "Moździerz M224 60 mm."
     }
   ]
 }
