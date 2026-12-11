@@ -3,6 +3,62 @@
   "updates": [
     {
       "date": "2026-12-11",
+      "title": "BIAŁA PLAGA – BANK ORION, ZIMOWE OKNA I NOWE UŻYWKI",
+      "intro": "Ocaleni! Zimowa Deer Isle dostaje dziś kilka nowości, które przydadzą się każdemu, kto chce przetrwać mróz i dorobić się na wyspie.",
+      "sections": [
+        {
+          "title": "BANK W TABLECIE ORION",
+          "items": [
+            "W tablecie Orion pojawił się **bank**. Swoje oszczędności możesz trzymać w bezpiecznym miejscu, zamiast nosić wszystko przy sobie."
+          ]
+        },
+        {
+          "title": "HANDLARZE I ZADANIA",
+          "items": [
+            "Okna handlarzy i zadań dostały **zimowe, animowane odświeżenie** w klimacie Białej Plagi.",
+            "Kilku NPC-ów stanęło teraz pewnie na ziemi – łatwiej z nimi porozmawiać i odebrać zadanie.",
+            "Na mapie w tablecie Orion znajdziesz znaczniki **Izby Ogrzania** i **Hanka** w Milo."
+          ]
+        },
+        {
+          "title": "NOWE UŻYWKI",
+          "items": [
+            "Na wyspie pojawiły się **używki**: możesz pędzić bimber, uprawiać rośliny w szklarni i zajrzeć do laboratorium.",
+            "Kontrabandę skupuje przemytnik **Antoni „Szron” Wolak**."
+          ]
+        },
+        {
+          "title": "POZOSTAŁE ZMIANY",
+          "items": [
+            "Panel skinów broni otwierasz teraz klawiszem **L**."
+          ]
+        }
+      ],
+      "outro": "Do zobaczenia na wyspie. Ubierz się ciepło."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "LAUNCHER 1.3.1 – ZIMOWY WYGLĄD I NOWA MUZYKA",
+      "intro": "Launcher dostał mroźne kolory, nową muzykę i nową ikonę.",
+      "sections": [
+        {
+          "title": "WYGLĄD",
+          "items": [
+            "Podświetlenia zakładek, przycisk **GRAJ**, paski postępu i etykiety są teraz w lodowej bieli z błękitem.",
+            "Status serwera jest czytelniejszy: **ONLINE** świeci na zielono, **OFFLINE** na czerwono.",
+            "Nowa ikona launchera – lodowe „K”. Skrót na pulpicie nazywa się teraz „Konflikt Biała Plaga”."
+          ]
+        },
+        {
+          "title": "MUZYKA",
+          "items": [
+            "Nowy, spokojny utwór w tle: gitara, bałałajka i niskie smyczki w zimowym, ponurym klimacie."
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
       "title": "KONFLIKT: BIAŁA PLAGA – NOWY SERWER",
       "intro": "Ocaleni! Nasdara zostaje za nami. Serwer przenosi się na skutą lodem wyspę **Deer Isle**. Zaczynamy od zera: nowa mapa, nowe zadania i prawdziwa zima.",
       "sections": [

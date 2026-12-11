@@ -248,6 +248,11 @@
       "id": "3854360362",
       "name": "Szterben Skins",
       "description": "Skiny broni: kolekcje, zestawy do przebudowy broni, skrzynie, klucze i odznaki."
+    },
+    {
+      "id": "3854582608",
+      "name": "Szterben Używki",
+      "description": "Używki na zimowej wyspie: pędzenie bimbru, uprawa w szklarni, laboratorium i skup kontrabandy u przemytnika."
     }
   ],
   "szterbenMods": [
@@ -418,6 +423,12 @@
       "folder": "@SzterbenSkins",
       "workshopId": "3854360362",
       "description": "Skiny broni: kolekcje, zestawy do przebudowy broni, skrzynie, klucze i odznaki."
+    },
+    {
+      "name": "Szterben Używki",
+      "folder": "@SzterbenUzywki",
+      "workshopId": "3854582608",
+      "description": "Używki na zimowej wyspie: pędzenie bimbru, uprawa w szklarni, laboratorium i skup kontrabandy u przemytnika."
     }
   ]
 }
