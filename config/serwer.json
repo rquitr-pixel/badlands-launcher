@@ -253,6 +253,21 @@
       "id": "3854582608",
       "name": "Szterben Używki",
       "description": "Używki na zimowej wyspie: pędzenie bimbru, uprawa w szklarni, laboratorium i skup kontrabandy u przemytnika."
+    },
+    {
+      "id": "2903112334",
+      "name": "Give&Take",
+      "description": "Przekazywanie przedmiotów innym graczom z rąk do rąk."
+    },
+    {
+      "id": "2444247391",
+      "name": "Inventory Move Sounds",
+      "description": "Dźwięki przy przekładaniu przedmiotów w ekwipunku."
+    },
+    {
+      "id": "2873016243",
+      "name": "Lad's Lighting Overhaul",
+      "description": "Zmienione oświetlenie świata, w tym ciemniejsze noce."
     }
   ],
   "szterbenMods": [
