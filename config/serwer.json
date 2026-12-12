@@ -445,5 +445,45 @@
       "workshopId": "3854582608",
       "description": "Używki na zimowej wyspie: pędzenie bimbru, uprawa w szklarni, laboratorium i skup kontrabandy u przemytnika."
     }
+  ],
+  "serverInfo": [
+    {
+      "title": "Na serwerze",
+      "items": [
+        "Konflikt: Biała Plaga – zimowa wyspa Deer Isle: śnieg, mróz i zamiecie. Nowe postacie budzą się w izbie ogrzania w gospodzie w Milo.",
+        "Fabuła i handel: 264 zadania od zleceniodawców i handlarzy rozsianych po wyspie, w tym Echo, z którą skontaktujesz się przez radio albo osobiście. U handlarzy liczy się lojalność.",
+        "Frakcje AI, m.in. Gwardia, Numery, Rewizja i Kościół Płomienia. Czyściciele są wrogami wszystkich.",
+        "Strefy KOS są oznaczone na mapie w tablecie Orion, a tablet ostrzega ok. 300 m przed ich granicą. Część stref KOS jest skażona gazem (m.in. Paris Island, Arctica, KMUC i Area 42) – bez maski z filtrem długo tam nie przeżyjesz.",
+        "Kreator postaci: zasady serwera, imię i nazwisko, wygląd, życiorys z dowodem osobistym, umiejętności, zestaw i miejsce startu.",
+        "Profesje oraz własne umiejętności i perki (SzterbenSkills), rozbudowana medycyna (Szterben Medicine).",
+        "Podziemne schrony z włazem (lvl 1–3) do rozbudowy i urządzenia.",
+        "Kto zginie, wraca jako zarażony w swoim ekwipunku. Antidotum trzeba zdobyć.",
+        "Broń palna jest bardzo rzadka, najczęściej trafisz na pistolet. Pojazdów jest niewiele (Łada, GAZ, ZIL), a części trzeba znaleźć.",
+        "Tablet Orion z mapą wyspy i bankiem, używki (bimber, szklarnia, laboratorium) i skup kontrabandy u przemytnika, skiny broni (klawisz L).",
+        "Przedmioty przekażesz innym graczom z rąk do rąk, a przekładaniu rzeczy w ekwipunku towarzyszą dźwięki. Noce są ciemniejsze.",
+        "Restarty serwera: 00:00, 06:00, 12:00, 18:00."
+      ]
+    },
+    {
+      "title": "Najważniejsze zasady",
+      "items": [
+        "RP: prawdziwe imię i nazwisko postaci, mikrofon, zakaz metagamingu.",
+        "Nagrywaj grę: nagranie jest obowiązkowe przy każdym zgłoszeniu i przy każdej akcji agresywnej (3 min przed i 3 min po).",
+        "Poza strefami KOS (oznaczonymi na mapie w tablecie) najpierw inicjacja głosem, potem broń. Zakaz RDM i VDM.",
+        "Combat log = śmierć postaci + kara. Cheaty i exploity = ban permanentny.",
+        "Rajdy (włamania) wyłącznie od soboty 18:00 do niedzieli 0:00.",
+        "Wojna między osadami tylko po wypowiedzeniu zgłoszonym na Discordzie: atak najwcześniej po 24 h, max 2 wojny naraz.",
+        "Rejestracja osady i zgłoszenia: ticket na Discordzie.",
+        "Pełny regulamin: zakładka Regulamin w launcherze oraz konflikt.grok.me (zakładka Regulamin)."
+      ]
+    },
+    {
+      "title": "Język",
+      "text": "Mody mają polskie tłumaczenie. Ustaw język gry na polski (DayZ › Opcje › Gra › Język)."
+    },
+    {
+      "title": "Pomoc",
+      "text": "Problem z uruchomieniem? Zajrzyj na nasz Discord (przycisk po lewej), kanał pomocy."
+    }
   ]
 }
