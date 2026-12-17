@@ -2,6 +2,30 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2026-12-17",
+      "title": "LAUNCHER 1.3.3 – NOWE SLAJDY BIAŁEJ PLAGI",
+      "intro": "Aktualności w launcherze przeniosły się na zimową wyspę. Stare slajdy z Nasdary odeszły, a na ich miejsce weszło pięć nowych filmów z Deer Isle.",
+      "sections": [
+        {
+          "title": "NOWE SLAJDY",
+          "items": [
+            "**Rynek Skinów** – Lucjan i jego broń w zimowych malowaniach.",
+            "**Bankowość Elektroniczna** – saldo i przelewy w tablecie Orion.",
+            "**Biała Plaga** – surowa zima, zamieć i walka o ciepło.",
+            "**Wielowarstwowa Fabuła** – notatki, mapy i tajemnice wyspy.",
+            "**Twój dom, Twoja twierdza** – zimowe osady w SzterbenBuilding."
+          ]
+        },
+        {
+          "title": "POZOSTAŁE ZMIANY",
+          "items": [
+            "Lista modów, ustawienia i działanie launchera bez zmian. Launcher zaktualizuje się sam przy następnym uruchomieniu."
+          ]
+        }
+      ],
+      "outro": "Do zobaczenia na wyspie."
+    },
+    {
       "date": "2026-12-11",
       "title": "BIAŁA PLAGA – BANK ORION, ZIMOWE OKNA I NOWE UŻYWKI",
       "intro": "Ocaleni! Zimowa Deer Isle dostaje dziś kilka nowości, które przydadzą się każdemu, kto chce przetrwać mróz i dorobić się na wyspie.",
