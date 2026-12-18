@@ -2,6 +2,40 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2026-12-18",
+      "title": "KOMIS W MILO, REBALANS EKONOMII I ETAP 2 SKINÓW",
+      "intro": "Na zimowej wyspie otwiera się komis samochodowy w Milo, ceny w sklepach zostały dopasowane do realiów Białej Plagi, a tablet, czat i magazyn skinów dostały solidną porcję nowości i poprawek.",
+      "sections": [
+        {
+          "title": "KOMIS SAMOCHODOWY W MILO I KLUCZYKI",
+          "items": [
+            "**Salon i komis w Milo** – tuż obok izby ogrzania stanął ogrodzony plac z wiatą, palącym się piecykiem, handlarzem i ośmioma autami pokazowymi (od quada ATV po ciężarówkę M3S).",
+            "**Zakup i komis graczy** – pojazdy kupujesz prosto z konta w tablecie Orion, a swoje sprawne auto możesz wystawić na sprzedaż innym graczom (pieniądze przychodzą nawet wtedy, gdy jesteś offline).",
+            "**Kluczyki i stacyjka** – do każdego pojazdu przypisany jest fizyczny kluczyk (pięć osobnych modeli), bez którego nie odpalisz silnika.",
+            "**Pojazdy lądowe tylko z komisu** – dzikie spawny aut i quadów na wyspie zostały wyłączone; łodzie na wybrzeżach zostały bez zmian.",
+            "**Rozbiórka części palnikiem** – zdjęte drzwi, klapy i maski można teraz pociąć palnikiem z butlą na blachy."
+          ]
+        },
+        {
+          "title": "EKONOMIA, NBC I PORZĄDKI NA WYSPIE",
+          "items": [
+            "**Rebalans ekonomii** – ujednoliciliśmy ceny skupu i sprzedaży w sklepach, zleceniach, kasynie i usługach na całej wyspie.",
+            "**Komplet NBC za $50 000** – pełny strój ochronny do stref skażonych jest dostępny wyłącznie u handlarza i nie pojawia się już w zwykłym loocie na mapie.",
+            "**Koniec z urzędnikami** – NPC urzędników zostały usunięte z wyspy."
+          ]
+        },
+        {
+          "title": "TABLET, CZAT I MAGAZYN SKINÓW",
+          "items": [
+            "**Znacznik Lucjana i czytelniejsza mapa** – w tablecie Orion pojawił się stały znacznik Lucjana, a sama mapa wyspy jest znacznie wyraźniejsza.",
+            "**Rynek Skinów – Etap 2** – rozbudowany zestaw malowań broni oraz poprawki działania Magazynu skinów.",
+            "**Odświeżony czat i okna NPC** – wygodniejszy czat RP oraz dopracowane, bardziej czytelne okna rozmów i sklepów."
+          ]
+        }
+      ],
+      "outro": "Launcher automatycznie pobierze nowy mod Szterben Komis oraz zaktualizowane paczki przy uruchomieniu. Do zobaczenia na placu w Milo."
+    },
+    {
       "date": "2026-12-17",
       "title": "LAUNCHER 1.3.3 – NOWE SLAJDY BIAŁEJ PLAGI",
       "intro": "Aktualności w launcherze przeniosły się na zimową wyspę. Stare slajdy z Nasdary odeszły, a na ich miejsce weszło pięć nowych filmów z Deer Isle.",
