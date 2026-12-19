@@ -273,6 +273,11 @@
       "id": "3858480432",
       "name": "Szterben Komis",
       "description": "Salon handlarza w Milo, komis pojazdów między graczami, 5 kluczyków i cięcie części palnikiem."
+    },
+    {
+      "id": "3858798947",
+      "name": "Szterben Awarie",
+      "description": "Globalne awarie łączności i naprawa masztu radiowego z płytami PCB oraz minigrami technicznymi."
     }
   ],
   "szterbenMods": [
