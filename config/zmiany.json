@@ -2,6 +2,23 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2026-12-20",
+      "title": "BIAŁA PLAGA",
+      "intro": "Aktualizacja weszła w życie wraz z restartem serwera 20 grudnia o 0:00.",
+      "sections": [
+        {
+          "title": "ZMIANY",
+          "items": [
+            "Do beczek z wiecznym ogniem dodano możliwość rozmrażania jedzenia, gotowania czy wędzienia",
+            "Zwiększono ilość jedzenia w loot pool'u",
+            "Poprawiono wyświetlanie zawartości przedmiotów leżących na ziemi",
+            "Poprawiono wyświetlanie w otoczeniu ekwipunku zarażonych i ich lootowanie"
+          ]
+        }
+      ],
+      "outro": ""
+    },
+    {
       "date": "2026-12-18",
       "title": "KOMIS W MILO, REBALANS EKONOMII I ETAP 2 SKINÓW",
       "intro": "Na zimowej wyspie otwiera się komis samochodowy w Milo, ceny w sklepach zostały dopasowane do realiów Białej Plagi, a tablet, czat i magazyn skinów dostały solidną porcję nowości i poprawek.",
