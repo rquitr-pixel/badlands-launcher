@@ -3,6 +3,21 @@
   "updates": [
     {
       "date": "2026-12-20",
+      "title": "LAUNCHER 1.3.4 – POPRAWKA INTERFEJSU",
+      "intro": "Usunięto techniczne powiadomienie z pełnym poleceniem uruchomienia gry wyświetlane po kliknięciu GRAJ.",
+      "sections": [
+        {
+          "title": "POPRAWKI",
+          "items": [
+            "**Czysty start gry** – po uruchomieniu DayZ launcher nie wyświetla już okienka z technicznymi parametrami startowymi (`Uruchomiono (spawn)` / `DayZ_BE.exe ... -mod=...`).",
+            "**Stan przycisku bez zmian** – przycisk nadal przełącza się na `W GRZE / DayZ uruchomiony`, a lista modów, slajdy i ustawienia pozostają bez zmian."
+          ]
+        }
+      ],
+      "outro": "Launcher zaktualizuje się automatycznie przy uruchomieniu."
+    },
+    {
+      "date": "2026-12-20",
       "title": "BIAŁA PLAGA",
       "intro": "Aktualizacja weszła w życie wraz z restartem serwera 20 grudnia o 0:00.",
       "sections": [
