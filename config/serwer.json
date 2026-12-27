@@ -278,6 +278,16 @@
       "id": "3858798947",
       "name": "Szterben Awarie",
       "description": "Globalne awarie łączności i naprawa masztu radiowego z płytami PCB oraz minigrami technicznymi."
+    },
+    {
+      "id": "3863839834",
+      "name": "Szterben CodeLock",
+      "description": "Cyfrowe zamki szyfrowe (DigitalCodeLock) do baz i bram."
+    },
+    {
+      "id": "3864377186",
+      "name": "Szterben Explosives",
+      "description": "Granaty taktyczne (hukowy, zapalający, z gazem łzawiącym) i koktajl Mołotowa."
     }
   ],
   "szterbenMods": [
@@ -454,6 +464,18 @@
       "folder": "@SzterbenUzywki",
       "workshopId": "3854582608",
       "description": "Używki na zimowej wyspie: pędzenie bimbru, uprawa w szklarni, laboratorium i skup kontrabandy u przemytnika."
+    },
+    {
+      "name": "Szterben CodeLock",
+      "folder": "@SzterbenCodeLock",
+      "workshopId": "3863839834",
+      "description": "Cyfrowe zamki szyfrowe (DigitalCodeLock) do baz i bram."
+    },
+    {
+      "name": "Szterben Explosives",
+      "folder": "@SzterbenExplosives",
+      "workshopId": "3864377186",
+      "description": "Granaty taktyczne (hukowy, zapalający, z gazem łzawiącym) i koktajl Mołotowa."
     }
   ],
   "serverInfo": [
