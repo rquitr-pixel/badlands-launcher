@@ -2,6 +2,38 @@
   "_info": "Zakładka 'Zmiany' w launcherze. Najnowsza aktualizacja NA GÓRZE listy 'updates'. Nowy patchnote = nowy obiekt na początku listy (date RRRR-MM-DD lub tekst, title, intro, sections[{title, items[]}], outro). **tekst** = pogrubienie. Zmiana tego pliku w repo trafia do graczy bez nowej wersji launchera.",
   "updates": [
     {
+      "date": "2027-01-01",
+      "title": "BIAŁA PLAGA – ODŻYWIANIE, NOWE UŻYWKI I POPRAWKI",
+      "intro": "Noworoczna aktualizacja przynosi nowy system odżywiania, kolejne przedmioty do znalezienia na wyspie oraz poprawki rozgrywki.",
+      "sections": [
+        {
+          "title": "ODŻYWIANIE",
+          "items": [
+            "**Wartość posiłków** – sycące, gotowane i gorące jedzenie pomaga lepiej znosić zimno niż przekąski.",
+            "**Energia postaci** – odżywianie wpływa na wytrzymałość, regenerację i dreszcze. Nawet dobrze najedzona postać nadal musi chronić się przed mrozem."
+          ]
+        },
+        {
+          "title": "UŻYWKI",
+          "items": [
+            "Na wyspie można znaleźć **papierosy, blanty, cygara i skręty**, luzem lub w opakowaniach.",
+            "Rozpalony papieros, blant, cygaro lub skręt można założyć w slocie maski, aby trzymać go w ustach.",
+            "Poprawiono wygląd piwa i bimbru oraz ustępowanie skutków picia alkoholu."
+          ]
+        },
+        {
+          "title": "HANDLARZE I ROZGRYWKA",
+          "items": [
+            "Handlarze sprzedający broń mają teraz także amunicję sprzedawaną na sztuki. Broń pojawia się u nich pojedynczo do czasu kolejnej dostawy.",
+            "Poprawiono uruchamianie starć z przeciwnikami w Deepwater, które powodowało awarie serwera.",
+            "Zbudowane drzwi i ich zamki pozostają na miejscu po restarcie serwera.",
+            "Poprawiono odkładanie magazynków do kieszeni kamizelki i ładownic. Komendy /me i /do są teraz oznaczone jako /ME i /DO."
+          ]
+        }
+      ],
+      "outro": "Launcher automatycznie pobierze nowy mod Szterben Odżywianie oraz zaktualizowane paczki przy uruchomieniu. Do zobaczenia na wyspie."
+    },
+    {
       "date": "2026-12-20",
       "title": "LAUNCHER 1.3.4 – POPRAWKA INTERFEJSU",
       "intro": "Usunięto techniczne powiadomienie z pełnym poleceniem uruchomienia gry wyświetlane po kliknięciu GRAJ.",

@@ -288,6 +288,11 @@
       "id": "3864377186",
       "name": "Szterben Explosives",
       "description": "Granaty taktyczne (hukowy, zapalający, z gazem łzawiącym) i koktajl Mołotowa."
+    },
+    {
+      "id": "3867941162",
+      "name": "Szterben Odżywianie",
+      "description": "Odżywianie postaci: kalorie i wartość posiłków wpływają na wytrzymałość, regenerację i odporność na zimno."
     }
   ],
   "szterbenMods": [
@@ -476,6 +481,12 @@
       "folder": "@SzterbenExplosives",
       "workshopId": "3864377186",
       "description": "Granaty taktyczne (hukowy, zapalający, z gazem łzawiącym) i koktajl Mołotowa."
+    },
+    {
+      "name": "Szterben Odżywianie",
+      "folder": "@SzterbenOdzywianie",
+      "workshopId": "3867941162",
+      "description": "Odżywianie postaci: kalorie i wartość posiłków wpływają na wytrzymałość, regenerację i odporność na zimno."
     }
   ],
   "serverInfo": [
